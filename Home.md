@@ -1,10 +1,10 @@
 # Pour Souls Capstone group
 ## personnel
-Saibhaveesh Beemireddy
-Matthew Brown
-Brandon Enghauser
-George Hallai
-Matthew O'Donnell
+Saibhaveesh Beemireddy   
+Matthew Brown  
+Brandon Enghauser  
+George Hallai  
+Matthew O'Donnell  
 
 ## Project Purpose
 
