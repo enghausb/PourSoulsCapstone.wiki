@@ -24,10 +24,6 @@ While there are many devices on the market that claim to measure beer consumptio
 
 That's where our device stands out. We have designed a system that uses BLE technology to transfer data from the tap to the device, ensuring that there is absolutely zero data loss. This means that bar owners and beer producers can have complete confidence in the accuracy of the data they are receiving, allowing them to make data-driven decisions with confidence.
 
-Our device is also designed to be easy to install and use, with a user-friendly interface that requires minimal training. We understand that bar owners and beer producers have a lot on their plate, and we want to make sure that our device is not adding to their workload.
-
-In addition to its accuracy and ease of use, our device also offers a number of features that set it apart from other devices on the market. For example, our system is designed to be modular, allowing bar owners to easily add or remove taps as needed. We also offer real-time analytics and reporting, so that bar owners and beer producers can stay on top of trends and make informed decisions as quickly as possible.
-
 Overall, we believe that our device is the best option for accurately measuring beer consumption and providing valuable insights into consumption patterns. With its combination of accuracy, ease of use, and advanced features, we are confident that our device will help bar owners and beer producers optimize their operations and stay ahead of the competition.
 
 ## Where Can I Find It? Where is the Documentation?
