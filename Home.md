@@ -20,11 +20,11 @@ Overall, a device that tracks the amount of beer dispensed on a bar tap can help
 ## Why Ours is Best?
 When it comes to measuring the amount of beer being served at a bar, accuracy is key. A device that can provide accurate data on the amount of beer being dispensed can be incredibly valuable for both bar owners and beer producers, as it can help them make informed decisions about inventory, pricing, marketing, and more.
 
-While there are many devices on the market that claim to measure beer consumption accurately, not all devices are created equal. Some may have issues with data loss, which can lead to inaccuracies and lost revenue. Others may be difficult to install or use, requiring extensive training or maintenance.
+While there may be devices on the market that claim to measure beer consumption accurately, not all devices are created equal. Some may have issues with data loss, which can lead to inaccuracies and lost revenue. Others may be difficult to install or use, requiring extensive training or maintenance.
 
 That's where our device stands out. We have designed a system that uses BLE technology to transfer data from the tap to the device, ensuring that there is absolutely zero data loss. This means that bar owners and beer producers can have complete confidence in the accuracy of the data they are receiving, allowing them to make data-driven decisions with confidence.
 
-Overall, we believe that our device is the best option for accurately measuring beer consumption and providing valuable insights into consumption patterns. With its combination of accuracy, ease of use, and advanced features, we are confident that our device will help bar owners and beer producers optimize their operations and stay ahead of the competition.
+Overall, we believe that our device is the best option for accurately measuring beer consumption and providing valuable insights into consumption patterns. With its combination of accuracy and data preservation, we are confident that our device will help bar owners and beer producers optimize their operations and stay ahead of the competition.
 
 ## Where Can I Find It? Where is the Documentation?
 
