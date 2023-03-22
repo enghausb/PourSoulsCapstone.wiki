@@ -28,7 +28,7 @@ Our device is also designed to be easy to install and use, with a user-friendly 
 
 In addition to its accuracy and ease of use, our device also offers a number of features that set it apart from other devices on the market. For example, our system is designed to be modular, allowing bar owners to easily add or remove taps as needed. We also offer real-time analytics and reporting, so that bar owners and beer producers can stay on top of trends and make informed decisions as quickly as possible.
 
-Overall, we believe that our device is the best option on the market for accurately measuring beer consumption and providing valuable insights into consumption patterns. With its combination of accuracy, ease of use, and advanced features, we are confident that our device will help bar owners and beer producers optimize their operations and stay ahead of the competition.
+Overall, we believe that our device is the best option for accurately measuring beer consumption and providing valuable insights into consumption patterns. With its combination of accuracy, ease of use, and advanced features, we are confident that our device will help bar owners and beer producers optimize their operations and stay ahead of the competition.
 
 ## Where Can I Find It? Where is the Documentation?
 
