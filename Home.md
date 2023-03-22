@@ -7,6 +7,7 @@ George Hallai
 Matthew O'Donnell  
 
 ## Project Purpose
+In the bar/restaurant inventory management, being able to track stock accurately and in a timely manner is key. Furthermore, it is useful for bar/restaurant owners to keep track of which products are selling well and which are not, so they can stock and restock accordingly. Pour Souls has created the framework for measuring the volume of a given pour when a drink is ordered, and currently transmits this information over Wi-Fi. To ensure that all the information is captured in the event of a Wi-Fi outage, we are to investigate and implement a Bluetooth implementation of the same feature. 
 
 ## What Problem Does This Solve?
 By accurately measuring the amount of beer being served, this device can provide valuable insights into consumption patterns and help identify opportunities to improve profitability and customer satisfaction.
