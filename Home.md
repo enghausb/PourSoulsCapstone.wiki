@@ -18,6 +18,7 @@ For beer producers, the device provides valuable insights into how their product
 Overall, a device that tracks the amount of beer dispensed on a bar tap can help both bar owners and beer producers make data-driven decisions that optimize profitability, customer satisfaction, and product quality. By providing real-time insights into consumption patterns, this device can help bar owners and beer producers stay ahead of the competition and make the most of their resources.
 
 ## Why Ours is Best?
+Ours is the best because we will have absolutely zero data loss.
 
 ## Where Can I Find It? Where is the Documentation?
 
