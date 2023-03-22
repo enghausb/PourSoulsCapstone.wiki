@@ -29,9 +29,9 @@ Overall, we believe that our device is the best option for accurately measuring 
 ## Where Can I Find It? Where is the Documentation?
 You can contact any of our Pour Soul Systems Capstone group if you want to learn more about what our contributions were or if you want insight into how the product works. Unfortunately, due to NDA's that we signed, we can only disclose so much technical details about the product but we can talk about what we did.
 
-If you want to learn more about the product itself, Tim Armstrong (Pour Soul Systems founder) and Sam Goral (CTO) could maybe give you more information.
 
 ## Whom Can I Contact For More Information?
+If you want to learn more about the product itself, Tim Armstrong (Pour Soul Systems founder) and Sam Goral (CTO) could maybe give you more information.
 
 ## Where Can I Download/Run/Use What's Being Offered?
 Unfortunately, what is being offered is proprietary and legally protected, and thus cannot be offered publicly. If you are interested in obtaining handles for your bar, please reach out to Tim Armstrong to get your bar connected
