@@ -27,6 +27,9 @@ That's where our device stands out. We have designed a system that uses BLE tech
 Overall, we believe that our device is the best option for accurately measuring beer consumption and providing valuable insights into consumption patterns. With its combination of accuracy and data preservation, we are confident that our device will help bar owners and beer producers optimize their operations and stay ahead of the competition.
 
 ## Where Can I Find It? Where is the Documentation?
+You can contact any of our Pour Soul Systems Capstone group if you want to learn more about what our contributions were or if you want insight into how the product works. Unfortunately, due to NDA's that we signed, we can only disclose so much technical details about the product but we can talk about what we did.
+
+If you want to learn more about the product itself, Tim Armstrong (Pour Soul Systems founder) and Sam Goral (CTO) could maybe give you more information.
 
 ## Whom Can I Contact For More Information?
 
